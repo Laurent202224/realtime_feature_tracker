@@ -1,0 +1,13 @@
+# Ignore model weights / checkpoints
+*.pt
+*.pth
+*.h5
+
+# Ignore images
+*.jpg
+
+# Ignore markdown files
+*.md
+
+# Ignore specific folder
+Instant-GI/checkpoints/epoch_best_ks_3_cupy/
