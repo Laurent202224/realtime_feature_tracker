@@ -9,5 +9,8 @@
 # Ignore markdown files
 *.md
 
+# Ignore output
+output/
+
 # Ignore specific folder
 Instant-GI/checkpoints/epoch_best_ks_3_cupy/
